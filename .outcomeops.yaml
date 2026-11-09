@@ -1,0 +1,11 @@
+version: "1.0"
+code_generation:
+  backend: "go"
+project_context: |
+  go-consumer is the CONSUMER repo in the Go cross-repo test pair (producer =
+  go-shared). app/service.go imports github.com/bcarpio/go-shared/mathx and calls
+  mathx.Add / mathx.Multiply across the repo boundary (ADR-056).
+ingestion:
+  symbol_graph:
+    enabled: true
+    languages: ["go"]
